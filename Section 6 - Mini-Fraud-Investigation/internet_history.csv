@@ -1,0 +1,48 @@
+﻿date,time,website domain,webpage url,webpage title,historical visit count
+01-Nov-23,12:45,amazon.com,https://www.amazon.com,Amazon,20
+01-Nov-23,15:20,nytimes.com,https://www.nytimes.com,New York Times,8
+02-Nov-23,09:30,github.com,https://github.com,GitHub,15
+02-Nov-23,11:45,weather.com,https://weather.com,Weather Forecast,12
+02-Nov-23,14:20,healthline.com,https://www.healthline.com,Health Tips,7
+02-Nov-23,17:10,spotify.com,https://www.spotify.com,Music Streaming,18
+03-Nov-23,10:00,reddit.com,https://www.reddit.com/r/worldnews,World News,9
+03-Nov-23,13:30,ebay.com,https://www.ebay.com,Buy and Sell,11
+03-Nov-23,16:45,webmd.com,https://www.webmd.com,Medical Information,6
+04-Nov-23,11:20,techcrunch.com,https://techcrunch.com,Tech News,14
+04-Nov-23,14:55,allrecipes.com,https://www.allrecipes.com,Recipe Ideas,7
+04-Nov-23,18:10,coursera.org,https://www.coursera.org,Online Courses,10
+05-Nov-23,09:00,nationalgeographic.com,https://www.nationalgeographic.com,Science and Nature,8
+05-Nov-23,12:30,theguardian.com,https://www.theguardian.com,The Guardian,11
+05-Nov-23,15:40,medicalnewstoday.com,https://www.medicalnewstoday.com,Health News,6
+05-Nov-23,23:39,tornado.cash,https://tornado.cash/login,Login,14
+05-Nov-23,23:40,tornado.cash,https://tornado.cash/account,MyAccount,12
+06-Nov-23,10:15,forbes.com,https://www.forbes.com,Business and Finance,13
+06-Nov-23,13:20,aljazeera.com,https://www.aljazeera.com,Al Jazeera,9
+07-Nov-23,15:25,techradar.com,https://www.techradar.com,Tech Reviews,8
+07-Nov-23,18:30,bbc.co.uk,https://www.bbc.co.uk,Home,15
+08-Nov-23,09:10,thekitchn.com,https://www.thekitchn.com,Food and Cooking,11
+08-Nov-23,12:20,usatoday.com,https://www.usatoday.com,USA Today,9
+09-Nov-23,17:20,goodhousekeeping.com,https://www.goodhousekeeping.com,Home and Family,7
+10-Nov-23,11:15,mentalfloss.com,https://www.mentalfloss.com,History and Culture,9
+12-Nov-23,00:46,coinbase.com,https://www.coinbase.com/price/bitcoin,Bitcoin,32
+12-Nov-23,00:59,coinbase.com,https://www.coinbase.com/price/rocket,Rocket,69
+21-Nov-23,22:40,rocketinv.com,https://portfolio.rocketinv.com,Rocket Investments Portfolio,13
+21-Nov-23,22:40,rocketinv.com,https://staking.rocketinv.com,Rocket Investments Staking Pool,10
+21-Nov-23,22:40,rocketinv.com,https://assets.rocketinv.com,Rocket Investments Asset Tracker,10
+22-Nov-23,13:40,finance.yahoo.com,https://finance.yahoo.com,Financial Market News,13
+22-Nov-23,16:45,bleacherreport.com,https://bleacherreport.com,Sports Scores,8
+23-Nov-23,11:10,rd.com,https://www.rd.com,Health and Wellness,10
+23-Nov-23,14:35,goodhousekeeping.com,https://www.goodhousekeeping.com,Cleaning Tips,7
+23-Nov-23,17:30,nytimes.com,https://www.nytimes.com,New York Times,8
+24-Nov-23,09:20,techcrunch.com,https://techcrunch.com,Startup News,14
+24-Nov-23,12:55,allrecipes.com,https://www.allrecipes.com,Recipe Ideas,7
+24-Nov-23,16:10,coursera.org,https://www.coursera.org,Online Courses,10
+25-Nov-23,10:00,nationalgeographic.com,https://www.nationalgeographic.com,Science and Nature,8
+25-Nov-23,13:25,theguardian.com,https://www.theguardian.com,The Guardian,11
+01-Dec-23,09:09,google.com,https://www.google.com/search?q=train+times+to+London,Search train times to London,1
+01-Dec-23,09:10,trainline.com,https://www.trainline.com,Home,4
+02-Dec-23,14:15,google.com,https://www.google.com/search?q=how+to+fix+a+fence,Search how to fix a fence,1
+02-Dec-23,14:17,youtube.com,https://www.youtube.com/watch?v=y1ZIZhl-Cik,How To Repair a Fence | The Home Depot ,1
+05-Dec-23,10:00,nationalgeographic.com,https://www.nationalgeographic.com,Science and Nature,8
+05-Dec-23,13:25,theguardian.com,https://www.theguardian.com,The Guardian,11
+05-Dec-23,16:40,medicalnewstoday.com,https://www.medicalnewstoday.com,Health News,6
